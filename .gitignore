@@ -1,0 +1,6 @@
+Dev/node_modules/
+Dev/dist/
+Dev/docs/tests/demo_frames/
+*.log
+.DS_Store
+Thumbs.db
